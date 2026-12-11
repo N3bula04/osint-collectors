@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- README: say which projects actually use the library. Domain Brand Alert does; osint-pivot-tool still has its own collectors.
+
 - Enforce cache and saved RDAP path containment, pin CI actions, and enable weekly Dependabot updates.
 
 - Add opt-in live smoke tests for crt.sh, RDAP and DNS, with a manually triggered GitHub Actions workflow.
