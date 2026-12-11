@@ -14,9 +14,11 @@ replay mode that blocks the network so tests are reproducible.
 ## What this is (and isn't)
 
 This is a personal project. I built it while learning threat-intelligence and
-OSINT tooling, and it's part of my portfolio. It pulls shared code out of two of
-my other projects, [osint-pivot-tool](https://github.com/N3bula04/osint-pivot-tool)
-and Domain Brand Alert, so both use the same collectors.
+OSINT tooling, and it's part of my portfolio. The collection code was extracted
+from my [osint-pivot-tool](https://github.com/N3bula04/osint-pivot-tool) 0.3.2.
+[Domain Brand Alert](https://github.com/N3bula04/domain-brand-alert) uses this
+library, pinned to tag `v0.1.0`. osint-pivot-tool still has its own copy of the
+collectors in `collectors.py` and doesn't depend on this library.
 
 - It **only collects and caches**. It doesn't rate, score or attribute anything.
   The tools that use it make those judgements.
